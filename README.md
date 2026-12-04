@@ -16,6 +16,10 @@ Swift and JS lover <3
 
 ![Apps](https://go-skill-icons.vercel.app/api/icons?i=macos,zen,vscode,vscodeinsiders,claude,figma)
 
+### Languages i'm currently learning :
+
+![Languages i'm learning](https://skillicons.dev/icons?i=c,cpp,go)
+
 ### Projects I work on
 - **YT-SwiftUI** : A simple GUI for yt-dlp built using Swift and SwiftUI for macOS.
 
