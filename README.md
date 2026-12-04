@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello !
 
-<!--
-**loukas1212/loukas1212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Loukas, a French developer mainly creating apps and Discord bots.
 
-Here are some ideas to get you started:
+Swift and JS lover <3 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages 
+
+![Languages](https://skillicons.dev/icons?i=swift,js,ts,python,html,css,bash)
+
+### Services I use
+
+![Services](https://go-skill-icons.vercel.app/api/icons?i=proxmox,gitea,docker,portainer,githubactions)
+
+### The apps/OS I use everyday
+
+![Apps](https://go-skill-icons.vercel.app/api/icons?i=macos,zen,vscode,vscodeinsiders,claude,figma)
+
+### Projects I work on
+- **YT-SwiftUI** : A simple GUI for yt-dlp built using Swift and SwiftUI for macOS.
+
+- **Droplets Collections** : Droplets (extensions) I made for the [Droppy](https://getdroppy.app) macOS application ([link to the repos](https://github.com/loukas1212?tab=repositories&q=droplet&type=&language=&sort=)).
+
+- **Project EITS** : A multifunction Discord bot built in JS and TS (Work in Progress, not public yet).
+
+### Stats
+
+![Stats](https://github-stats-extended.vercel.app/api/top-langs?username=loukas1212&layout=donut&langs_count=6&disable_animations=true&theme=dark)
