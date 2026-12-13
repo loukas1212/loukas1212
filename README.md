@@ -27,6 +27,8 @@ Swift and JS lover <3
 
 - **Project EITS** : A multifunction Discord bot built in JS and TS (Work in Progress, not public yet).
 
+- - **Solaris** : A multifunction replacement of spotlight for macOS (Work in Progress, not public yet).
+
 ### Stats (Public repositories only)
 
 ![Stats](https://github-stats-extended.vercel.app/api/top-langs?username=loukas1212&layout=donut&langs_count=6&disable_animations=true&theme=dark)
