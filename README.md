@@ -8,14 +8,6 @@ Swift and JS lover <3
 
 ![Languages](https://skillicons.dev/icons?i=swift,js,ts,python,html,css,bash)
 
-### Services I use
-
-![Services](https://go-skill-icons.vercel.app/api/icons?i=proxmox,gitea,docker,portainer,githubactions)
-
-### The apps/OS I use everyday
-
-![Apps](https://go-skill-icons.vercel.app/api/icons?i=macos,zen,vscode,vscodeinsiders,claude,figma)
-
 ### Languages i'm currently learning
 
 ![Languages i'm learning](https://skillicons.dev/icons?i=c,cpp,go)
