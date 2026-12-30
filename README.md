@@ -2,8 +2,6 @@
 
 I am Loukas, a French developer mainly creating apps and Discord bots.
 
-Swift and JS lover <3 
-
 ### Languages 
 
 ![Languages](https://skillicons.dev/icons?i=swift,js,ts,python,html,css,bash)
@@ -16,8 +14,6 @@ Swift and JS lover <3
 - **YT-SwiftUI** : A simple GUI for yt-dlp built using Swift and SwiftUI for macOS.
 
 - **Droplets Collections** : Droplets (extensions) I made for the [Droppy](https://getdroppy.app) macOS application ([link to the repos](https://github.com/loukas1212?tab=repositories&q=droplet&type=&language=&sort=)).
-
-- **Project EITS** : A multifunction Discord bot built in JS and TS (Work in Progress, not public yet).
 
 - **Solaris** : A multifunction replacement of spotlight for macOS (Work in Progress, not public yet).
 
